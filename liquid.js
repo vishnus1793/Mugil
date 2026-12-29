@@ -3,7 +3,7 @@ export function mountLiquid(root, options={}) {
   const config={enabled:true,strength:.72,speed:.32,...options};
   if(!config.enabled)return;
   const motion=matchMedia('(prefers-reduced-motion: reduce)');
-  const layers=[...root.querySelectorAll('.split,.work')].map(section=>{
+  const layers=[...root.querySelectorAll('.split')].map(section=>{
     const canvas=document.createElement('canvas');canvas.className='liquid-field';canvas.setAttribute('aria-hidden','true');section.prepend(canvas);
     const ctx=canvas.getContext('2d',{alpha:true});return {section,canvas,ctx,x:.5,y:.5,tx:.5,ty:.5,active:0,target:0,visible:false};
   }).filter(l=>l.ctx);

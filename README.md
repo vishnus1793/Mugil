@@ -17,4 +17,9 @@ Homepage rebuilt from reference.svg. Exact orbital paths extracted to orbit.svg.
 
 ## v1.5 — Orbital and header refinement
 The central canvas uses perspective-projected 3D rings with shared geometry clipped into contrasting halves. Animation pauses offscreen, in hidden tabs, and with reduced motion. Configure speed, line count and strokes in content.js. The global header uses the original homepage typography and coordinates on all routes; mobile uses the original 12px navigation. The original SVG remains included as a reference. No backend or dependency changes. Browser visual and FPS verification are still required.
-# Mugil
+
+## v1.6 — Selected Work deep space
+Canvas star layers and a cached procedural nebula, cursor parallax, project constellation connections and hover/focus highlights. Existing project positions and routes retained. Rendering pauses outside viewport and falls back to a static scene on reduced-motion or slow devices. Nebula is procedural, not astronomical photography.
+
+## v1.7
+Larger homepage and global footer text, centered SVG down arrow, and repeatable smooth in-page Work navigation (including when #work is already active).
