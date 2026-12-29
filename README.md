@@ -1,0 +1,20 @@
+# Mugil
+Dependency-free static ES module website. Run `python3 -m http.server 8080` in this directory and open http://localhost:8080. Deploy the directory to any static host. Hash routes support direct links without server rewrites.
+
+Edit content.js for project names, colors and copy; style.css for visual tokens; app.js for layouts and interactions. The quote form validates and exports a local JSON enquiry; connect a real endpoint before accepting customer enquiries. The geometric art and project previews are procedural placeholders, not original reference assets. The recording does not expose the original source, exact fonts, or mobile layouts; these are approximations. Reduced motion is supported. Browser/device testing is still required before production deployment.
+
+## Liquid background (v1.1)
+Procedural Canvas 2D liquid contours with pointer-responsive ripples on split-screen and work sections. Adjust `liquid` in `content.js` (enabled, strength, speed). Animation is capped near 25 FPS, uses bounded render resolution, pauses offscreen or in hidden tabs, and becomes static with reduced motion. No dependencies.
+
+## v1.2
+Home hero tuned to supplied desktop screenshot: centered navigation, split palette, headline proportions, orbital artwork scale and quote tab. Browser chrome is not part of the website. Existing liquid animation and routes retained.
+
+## v1.3
+Higher contrast animated liquid folds, stronger pointer ripples, cache-busted modules and SVG favicon.
+
+## v1.4
+Homepage rebuilt from reference.svg. Exact orbital paths extracted to orbit.svg. Homepage is static to match the SVG; liquid remains on other eligible sections. Services is a placeholder route.
+
+## v1.5 — Orbital and header refinement
+The central canvas uses perspective-projected 3D rings with shared geometry clipped into contrasting halves. Animation pauses offscreen, in hidden tabs, and with reduced motion. Configure speed, line count and strokes in content.js. The global header uses the original homepage typography and coordinates on all routes; mobile uses the original 12px navigation. The original SVG remains included as a reference. No backend or dependency changes. Browser visual and FPS verification are still required.
+# Mugil
