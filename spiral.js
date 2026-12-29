@@ -30,7 +30,7 @@ export function mountSpiral(hero) {
       ctx.save();
       // Clip via a separate Path2D so both halves share identical projected geometry.
       const clip=new Path2D();
-      if(mobile)clip.rect(0,i*h/2,w,h/2);else clip.rect(i*w/2,0,w/2,h);
+      if(mobile){if(i===1){ctx.restore();continue;}clip.rect(0,0,w,h);}else clip.rect(i*w/2,0,w/2,h);
       ctx.clip(clip);ctx.strokeStyle=i?spiral.darkStroke:spiral.lightStroke;ctx.stroke();ctx.restore();
     }
   }

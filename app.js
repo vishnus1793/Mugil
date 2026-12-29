@@ -1,5 +1,5 @@
 import {mountSpace} from './space.js?v=1.6';
-import {mountSpiral} from './spiral.js?v=1.5';
+import {mountSpiral} from './spiral.js?v=1.8';
 import {brand,projects,liquid} from './content.js?v=1.5';
 import {mountLiquid} from './liquid.js?v=1.6';
 let disposeLiquid, disposeSpiral, disposeSpace;

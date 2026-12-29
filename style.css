@@ -62,3 +62,14 @@
 .scroll-next svg{display:block;width:48%;height:48%;pointer-events:none}
 footer{font-size:14px;line-height:1.4;gap:12px;flex-wrap:wrap}
 @media(max-width:700px){.reference-footer,.right .reference-footer{font-size:12px;bottom:22px}.reference-panel.right .reference-footer{right:76px}.scroll-next{bottom:22px;right:24px;width:44px;height:44px}.reference-rule.bottom{bottom:49px}footer{font-size:12px}}
+
+/* v1.8: Small-screen hero orbit only. Desktop remains unchanged. */
+@media (max-width:700px){
+  .reference-hero .reference-orbit{
+    left:auto; right:clamp(12px,5vw,35px);
+    top:clamp(105px,calc(90px + 5vw),125px);
+    width:clamp(84px,29vw,170px);
+    height:clamp(84px,29vw,170px);
+    transform:none; opacity:.85;
+  }
+}

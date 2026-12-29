@@ -23,3 +23,6 @@ Canvas star layers and a cached procedural nebula, cursor parallax, project cons
 
 ## v1.7
 Larger homepage and global footer text, centered SVG down arrow, and repeatable smooth in-page Work navigation (including when #work is already active).
+
+### v1.8
+Mobile only (up to 700 CSS px): move the orbit to the upper-right ivory space, use light-background strokes throughout, and preserve desktop placement.
