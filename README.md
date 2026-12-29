@@ -26,3 +26,6 @@ Larger homepage and global footer text, centered SVG down arrow, and repeatable 
 
 ### v1.8
 Mobile only (up to 700 CSS px): move the orbit to the upper-right ivory space, use light-background strokes throughout, and preserve desktop placement.
+
+## v1.9
+Selected Work uses the supplied SVG geometry as live inline SVG with accessible project links, animated stars, signal paths and interface layers. On small screens the constellation scrolls horizontally to preserve readable labels and exact relative positions. Animation pauses offscreen and respects reduced motion.

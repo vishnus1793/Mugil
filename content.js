@@ -1,5 +1,5 @@
 export const brand={name:'Mugil',tamil:'முகில்',hero:['You build it\nPhysically,','We design it\nDigitally.'],about:'Mugil is a cloud and technology studio. Two perspectives, one shared vision. This is placeholder content for the future company story.'};
-export const projects=[{name:'Nimbus',type:'Cloud infrastructure',color:'#a6a99b'},{name:'Stratus',type:'Digital platforms',color:'#777f91'},{name:'Cirrus',type:'Connected systems',color:'#ad957e'},{name:'Atlas',type:'Data architecture',color:'#c5c2a2'},{name:'Horizon',type:'Technology solutions',color:'#829c89'}];
+export const projects=[{name:'Nimbus',type:'Artificial intelligence',color:'#a6a99b'},{name:'Stratus',type:'Software engineering',color:'#777f91'},{name:'Cirrus',type:'API & integrations',color:'#ad957e'},{name:'Atlas',type:'Cloud architecture',color:'#c5c2a2'},{name:'Horizon',type:'Digital applications',color:'#829c89'}];
 
 export const liquid={enabled:true,strength:1.15,speed:0.65};
 

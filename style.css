@@ -73,3 +73,31 @@ footer{font-size:14px;line-height:1.4;gap:12px;flex-wrap:wrap}
     transform:none; opacity:.85;
   }
 }
+
+/* v1.9: exact reference constellation, independent of the hero. */
+.work.reference-work{padding:0;display:grid;place-items:center;background:#080c14;min-height:100svh;overflow:hidden}
+.work-stage{width:min(100%,1600px);margin:auto;overflow:hidden}
+.work-reference{display:block;width:100%;height:auto;overflow:visible;font-family:monospace}
+.work-reference .work-node{outline:none;cursor:pointer;--px:0px;--py:0px}
+.work-reference .node-motion{transform-box:fill-box;transform-origin:center;translate:var(--px) var(--py);transition:filter .35s}
+.work-reference .work-node:hover .node-motion,.work-reference .work-node:focus-visible .node-motion{filter:brightness(1.35)}
+.work-reference .work-node:focus-visible .node-hit{stroke:#c2d2e0;stroke-width:1;stroke-dasharray:3 3}
+.work-reference .work-node:hover text,.work-reference .work-node:focus-visible text{fill:#fff}
+.work-reference .work-node text{transition:fill .3s}
+.work-reference .work-star{animation:reference-twinkle var(--duration) ease-in-out var(--delay) infinite alternate}
+.work-reference .network-track{animation:reference-flow 24s linear infinite;transition:opacity .4s}
+.work-reference:has(.work-node:hover,.work-node:focus-visible) .network-track{opacity:.65}
+.work-reference .node-motion{animation:reference-float 7s ease-in-out infinite alternate}
+.work-reference .node-1 .node-motion{animation-delay:-2s}.work-reference .node-2 .node-motion{animation-delay:-4s}.work-reference .node-3 .node-motion{animation-delay:-1s}.work-reference .node-4 .node-motion{animation-delay:-3s}
+.work-reference .neural-pulse,.work-reference .neural-link{animation:reference-signal 3.8s ease-in-out var(--phase) infinite alternate}
+.work-reference .device-layer{animation:reference-layer 5s ease-in-out var(--phase) infinite alternate}
+.work-reference .node-2 .node-motion>path{animation:reference-signal 4s ease-in-out var(--phase) infinite alternate}
+.work-reference *{animation-play-state:paused!important}
+.work-animate .work-reference *{animation-play-state:running!important}
+@keyframes reference-twinkle{from{opacity:calc(var(--alpha)*.65)}to{opacity:var(--alpha)}}
+@keyframes reference-flow{to{stroke-dashoffset:-64}}
+@keyframes reference-float{from{transform:translateY(-2px)}to{transform:translateY(2px)}}
+@keyframes reference-signal{from{opacity:.35}to{opacity:1}}
+@keyframes reference-layer{from{translate:0 -1.5px}to{translate:0 1.5px}}
+@media(max-width:700px){.work.reference-work{min-height:100svh;align-content:center}.work-stage{overflow-x:auto;overscroll-behavior-x:contain}.work-reference{min-width:650px}.work-stage:focus-visible{outline:1px solid #a5b4ca}}
+@media(prefers-reduced-motion:reduce){.work-reference *{animation:none!important;transition:none!important}}
