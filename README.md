@@ -32,3 +32,6 @@ Selected Work uses the supplied SVG geometry as live inline SVG with accessible 
 
 ## v2.0
 Light Selected Work ecosystem. Edit `ecosystem.js` for capability descriptions. Illustration assets are cropped from the approved concept image. Metrics describe the template's categories, not verified company performance. Existing project routes are retained. No dependencies.
+
+## v2.1
+Services directory with linked capability rows, descriptions, responsive layout and quote CTA.
