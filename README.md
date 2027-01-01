@@ -35,3 +35,6 @@ Light Selected Work ecosystem. Edit `ecosystem.js` for capability descriptions. 
 
 ## v2.1
 Services directory with linked capability rows, descriptions, responsive layout and quote CTA.
+
+## v2.2 SEO upgrade
+Static HTML pages are included for each canonical URL. Serve the repository root with `python3 -m http.server 8080` or deploy as a static Vercel site. No SPA catch-all rewrite is required. Legacy root hash links remain supported. The sitemap uses https://mugil-sand.vercel.app; update canonical URLs, robots.txt and sitemap.xml when changing domains. Submit sitemap.xml in a verified Google Search Console property. Run PageSpeed Insights after deployment. No analytics ID or consent policy was provided, so tracking and A/B testing are not enabled. The quote form still downloads an enquiry locally. No testimonials or client results are invented; work examples are illustrative. Blog articles are starter editorial content for review.
