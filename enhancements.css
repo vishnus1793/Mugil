@@ -1,0 +1,12 @@
+/* Mugil: opt-in, layout-neutral interaction layer. */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .service-row .service-arrow svg, .reference-copy .explore span, .services-end a span {
+    transition: translate 220ms cubic-bezier(.2,.7,.2,1);
+  }
+  .service-row:hover .service-arrow svg, .reference-copy .explore:hover span, .services-end a:hover span { translate: 3px -3px; }
+  .examples-grid article h2 a { text-decoration-thickness: 1px; text-underline-offset: .22em; }
+  .examples-grid article:hover h2 a { text-decoration-line: underline; }
+  .mugil-enter { animation: mugil-enter 420ms cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes mugil-enter { from { opacity: .72; translate: 0 5px; } to { opacity: 1; translate: 0 0; } }
+}
+#app :is(.service-row,.explore,.services-end a,.examples-grid a,.submit,.chips button):focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
